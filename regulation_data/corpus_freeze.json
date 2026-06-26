@@ -1,0 +1,28 @@
+{
+  "generated": "2026-04-01",
+  "corpus_articles_clean": 86,
+  "corpus_articles_incremental": 262,
+  "year_dist": {
+    "2017": 1,
+    "2018": 5,
+    "2019": 4,
+    "2020": 8,
+    "2021": 27,
+    "2022": 54,
+    "2023": 42,
+    "2024": 25,
+    "2025": 38,
+    "2026": 58
+  },
+  "weekly_rows": 273,
+  "non_warmup_weeks": 273,
+  "article_weeks": 122,
+  "usable_range": {
+    "start": "2021-W01",
+    "end": "2026-W13"
+  },
+  "macro_f1_genai": 0.6046,
+  "evaluation_n": 50,
+  "zscore_method": "expanding",
+  "corpus_hash": "53bebeaf7eb5264dbc206935a5c69de5"
+}

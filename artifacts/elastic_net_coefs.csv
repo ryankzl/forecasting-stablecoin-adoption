@@ -1,0 +1,17 @@
+,0
+vix_lag1,-0.0
+vix_lag4,0.0
+yield_spread_lag1,0.005578821120904767
+yield_spread_lag4,0.0002434678068874843
+total_mcap_logret_lag1,0.0068839140743656825
+total_mcap_logret_lag4,0.0025611702710433538
+btc_price_logret_lag1,0.0
+btc_price_logret_lag4,0.0
+dxy_logret_lag1,-0.0
+dxy_logret_lag4,0.0
+spx_logret_lag1,0.0
+spx_logret_lag4,0.0
+fed_rate_diff_lag1,-0.0006737242838907239
+fed_rate_diff_lag4,-0.0
+apy_diff_lag1,-0.0
+apy_diff_lag4,-0.0

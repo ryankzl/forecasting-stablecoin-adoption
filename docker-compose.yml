@@ -1,0 +1,26 @@
+services:
+  airflow:
+    build: .
+    env_file:
+      - .env
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW_HOME: /opt/airflow
+      PYTHONPATH: /opt/project
+      PROJECT_ROOT: /opt/project
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./src:/opt/project/src
+      - ./config:/opt/project/config
+      - ./data:/opt/project/data
+      - ./artifacts:/opt/project/artifacts
+      - ./plugins:/opt/airflow/plugins
+      - airflow_db:/opt/airflow
+    ports:
+      - "8080:8080"
+    working_dir: /opt/project
+    command: standalone
+
+volumes:
+  airflow_db:

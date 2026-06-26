@@ -1,0 +1,44 @@
+{
+  "order": [
+    1,
+    0,
+    0
+  ],
+  "aic": -1445.0973133629,
+  "bic": -1412.645094766236,
+  "significant_features": [
+    "vix_lag1",
+    "yield_spread_lag1",
+    "fed_rate_diff_lag1",
+    "apy_diff_lag1"
+  ],
+  "insignificant_features": [
+    "btc_price_logret_lag1",
+    "dxy_logret_lag1",
+    "spx_logret_lag1"
+  ],
+  "coefficients": {
+    "vix_lag1": 0.00022417512073712441,
+    "yield_spread_lag1": 0.003709200083535033,
+    "btc_price_logret_lag1": 0.01891582297179809,
+    "dxy_logret_lag1": -0.0033872315059516895,
+    "spx_logret_lag1": 0.05360814691289691,
+    "fed_rate_diff_lag1": -0.01798669786936203,
+    "apy_diff_lag1": -0.0012883729055933608,
+    "ar.L1": 0.3102061359292502,
+    "sigma2": 0.00027125601214265715
+  },
+  "pvalues": {
+    "vix_lag1": 0.09778857702512461,
+    "yield_spread_lag1": 1.0661860285936626e-11,
+    "btc_price_logret_lag1": 0.15553760310100392,
+    "dxy_logret_lag1": 0.9856170426894414,
+    "spx_logret_lag1": 0.2962491225053355,
+    "fed_rate_diff_lag1": 0.03930809209576547,
+    "apy_diff_lag1": 0.02735638666853918,
+    "ar.L1": 1.748814289598722e-12,
+    "sigma2": 5.818520267019131e-114
+  },
+  "y_train_mean": 0.010406514710087725,
+  "y_test_mean": 0.006470809645739045
+}

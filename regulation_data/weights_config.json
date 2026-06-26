@@ -1,0 +1,34 @@
+{
+    "_notes": {
+        "purpose": "Central tunable priors for CRI weighting; designed for sensitivity-tested defaults.",
+        "event_type_weights": "Ordered severity prior: Ban > Default > Speech (not hard-coded truth; recalibrate when larger labeled/outcome datasets exist).",
+        "jurisdiction_weights": "US > EU/UK > DEFAULT hierarchy reflects market concentration and spillover assumptions.",
+        "recalibration": "These values are treated as tunable parameters and should be revisited after sensitivity or forecast-lift evaluation."
+    },
+    "versions": [
+        {
+            "valid_from": "2015-01-01",
+            "jurisdictions": {
+                "US": 1.0,
+                "EU": 0.5,
+                "UK": 0.5,
+                "DEFAULT": 0.2
+            },
+            "event_types": {
+                "Ban": 1.5,
+                "Speech": 0.4,
+                "DEFAULT": 1.0
+            }
+        }
+    ],
+    "tunable_parameters": {
+        "alpha_attention": 0.25,
+        "beta_stress": 0.35,
+        "major_event_multiplier_high": 2.5,
+        "major_event_multiplier_low": 1.5,
+        "major_event_confidence_threshold": 0.75,
+        "major_event_terms_required_high": 2,
+        "finbert_neg_threshold": 0.3,
+        "finbert_pos_threshold": 0.3
+    }
+}
